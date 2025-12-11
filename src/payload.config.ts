@@ -9,6 +9,7 @@ import { Media } from './payload/collections/Media'
 import { Pages } from './payload/collections/Pages'
 import { Posts } from './payload/collections/Posts'
 import { Users } from './payload/collections/Users'
+import { Payments } from './payload/collections/Payments'
 import { Footer } from './payload/globals/Footer/config'
 import { Header } from './payload/globals/Header/config'
 import { plugins } from './payload/plugins'
@@ -68,7 +69,7 @@ export default buildConfig({
     // Set to false in production to use migrations only
     push: process.env.NODE_ENV !== 'production',
   }),
-  collections: [Pages, Posts, Media, Categories, Users, Teachers, YogaTypes],
+  collections: [Pages, Posts, Media, Categories, Users, Payments, Teachers, YogaTypes],
   cors: [getServerSideURL()].filter(Boolean),
   globals: [Header, Footer, SettingsConfig],
   plugins,
